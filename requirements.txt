@@ -1,0 +1,10 @@
+pandas
+scikit-learn
+xgboost
+lightgbm
+catboost
+joblib
+mlflow
+fastapi
+uvicorn
+python-multipart
